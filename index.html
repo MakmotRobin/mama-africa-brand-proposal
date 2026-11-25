@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Three website brand directions for Mama Africa Restaurant &amp; Bar, Cosenza.">
+<title>Mama Africa Brand Proposal</title>
+<link rel="icon" type="image/jpeg" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Kaushan+Script&family=Karla:wght@400;600;700;800&family=Bowlby+One&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0b0907;
+    --black-soft: #1a1511;
+    --gold: #f2a918;
+    --gold-deep: #c9850a;
+    --cream: #f6ecd9;
+    --cream-soft: #fbf5ea;
+    --red: #c8281e;
+    --green: #128a3e;
+    --orange: #e8671a;
+    --brown: #7a3e1a;
+    --ink: #2a1d14;
+  }
+  * { box-sizing: border-box; }
+  :root { color-scheme: light; }
+  body { margin: 0; background: #e9e4dc; font-family: 'Karla', system-ui, sans-serif; color: var(--ink); }
+  .page { max-width: 1180px; margin: 0 auto; padding-block: 32px 80px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .intro h1 { text-wrap: balance; }
+  .intro h1 { font-family: 'Karla'; font-weight: 800; font-size: 26px; margin: 0 0 6px; color: #1d1712; }
+  .intro p { margin: 0 0 6px; color: #4d4036; max-width: 760px; line-height: 1.5; }
+  .intro .note { font-size: 13px; color: #6b5c50; }
+  .intro .eyebrow { display: inline-block; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; color: #c8281e; margin-bottom: 8px; }
+
+  .direction { margin-top: 40px; border-radius: 10px; overflow: hidden; border: 3px solid transparent; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: border-color .15s; }
+  .direction-label { display: flex; align-items: baseline; gap: 14px; padding: 16px 20px; background: #fff; border-bottom: 1px solid #e6ddd0; }
+  .direction-label .letter { font-family: 'Alfa Slab One'; font-size: 26px; color: var(--black); }
+  .direction-label h2 { margin: 0; font-size: 19px; font-weight: 800; }
+  .direction-label p { margin: 2px 0 0; font-size: 14px; color: #5b4c40; }
+  .tags { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  .tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 3px 8px; border-radius: 3px; background: #efe7da; color: #5b4c40; white-space: nowrap; }
+
+  /* Shared brand motifs taken from the logo */
+  .zigzag { height: 14px; background-repeat: repeat-x; background-size: 84px 14px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='14'%3E%3Cpolygon points='0,14 7,0 14,14' fill='%23c8281e'/%3E%3Cpolygon points='14,14 21,0 28,14' fill='%23e8671a'/%3E%3Cpolygon points='28,14 35,0 42,14' fill='%23128a3e'/%3E%3Cpolygon points='42,14 49,0 56,14' fill='%23f2a918'/%3E%3Cpolygon points='56,14 63,0 70,14' fill='%237a3e1a'/%3E%3Cpolygon points='70,14 77,0 84,14' fill='%23e8671a'/%3E%3C/svg%3E"); }
+  .stripes { display: flex; height: 8px; }
+  .stripes span { flex: 1; }
+  .s-red { background: var(--red); } .s-green { background: var(--green); } .s-orange { background: var(--orange); } .s-gold { background: var(--gold); } .s-brown { background: var(--brown); }
+  .script { font-family: 'Kaushan Script', cursive; }
+  .slab { font-family: 'Alfa Slab One', serif; letter-spacing: .01em; }
+  .mini-nav { display: flex; align-items: center; gap: 22px; padding: 14px 28px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
+  .mini-nav img { width: 44px; height: 44px; border-radius: 6px; object-fit: cover; }
+  .mini-nav .spacer { flex: 1; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 6px; font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .07em; }
+
+  /* ---------- A: Night Kitchen (logo-native, dark) ---------- */
+  .a { background: var(--black); color: var(--cream); }
+  .a .mini-nav { color: var(--cream); border-bottom: 1px solid #2b231c; }
+  .a .mini-nav .cta { background: var(--gold); color: var(--black); padding: 9px 14px; border-radius: 5px; }
+  .a-hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 36px; padding: 44px 28px 40px; align-items: center; }
+  .a-hero .kicker { color: var(--gold); font-size: 34px; line-height: 1; }
+  .a-hero h3 { font-family: 'Alfa Slab One'; font-size: 54px; line-height: 1.02; margin: 6px 0 16px; color: var(--gold); text-transform: uppercase; }
+  .a-hero p { color: #d8ccb8; font-size: 16px; line-height: 1.6; max-width: 460px; margin: 0 0 24px; }
+  .a .btn-primary { background: var(--gold); color: var(--black); }
+  .a .btn-ghost { border: 2px solid var(--cream); color: var(--cream); margin-left: 10px; }
+  .a-photo { position: relative; }
+  .a-photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 200px 200px 8px 8px; border: 6px solid var(--gold); display: block; }
+  .a-photo .sticker { position: absolute; left: -26px; bottom: 34px; background: var(--red); color: var(--cream); padding: 12px 16px; border-radius: 6px; transform: rotate(-4deg); font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; box-shadow: 0 6px 16px rgba(0,0,0,.4); }
+  .a-photo .sticker b { display: block; font-family: 'Alfa Slab One'; font-size: 22px; letter-spacing: 0; text-transform: none; }
+  .a-menu { padding: 30px 28px 36px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; background: var(--black-soft); }
+  .a-dish { background: var(--black); border: 1px solid #2f261e; border-radius: 8px; overflow: hidden; }
+  .a-dish img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+  .a-dish div { padding: 12px 14px 14px; }
+  .a-dish h4 { margin: 0; font-family: 'Alfa Slab One'; font-weight: 400; font-size: 17px; color: var(--cream); display: flex; justify-content: space-between; }
+  .a-dish h4 span { color: var(--gold); }
+  .a-dish p { margin: 4px 0 0; font-size: 13px; color: #a89a87; }
+  .a-heading { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 12px; }
+  .a-heading .script { color: var(--gold); font-size: 30px; }
+  .a-heading .slab { color: var(--cream); font-size: 24px; text-transform: uppercase; }
+
+  /* ---------- B: Ankara Table (warm cream, editorial) ---------- */
+  .b { background: var(--cream-soft); color: var(--ink); }
+  .b .mini-nav { background: var(--black); color: var(--cream); }
+  .b .mini-nav .cta { background: var(--red); color: var(--cream); padding: 9px 14px; border-radius: 5px; }
+  .b-hero { display: grid; grid-template-columns: .95fr 1.05fr; min-height: 420px; }
+  .b-hero .text { padding: 48px 34px; display: flex; flex-direction: column; justify-content: center; border-right: 10px solid var(--gold); }
+  .b-hero .kicker { color: var(--red); font-size: 30px; }
+  .b-hero h3 { font-family: 'Alfa Slab One'; font-size: 48px; line-height: 1.04; margin: 6px 0 14px; color: var(--black); }
+  .b-hero h3 em { font-style: normal; color: var(--green); }
+  .b-hero p { font-size: 16px; line-height: 1.6; color: #4d3d30; margin: 0 0 22px; max-width: 420px; }
+  .b .btn-primary { background: var(--black); color: var(--gold); }
+  .b .btn-ghost { color: var(--black); border-bottom: 3px solid var(--orange); border-radius: 0; padding-left: 0; padding-right: 0; margin-left: 18px; }
+  .b-hero .photo { background: url('images/dish-jollof.jpg') center/cover; position: relative; }
+  .b-hero .photo .frame { position: absolute; right: 24px; bottom: 24px; background: var(--cream-soft); padding: 12px 16px; border-left: 6px solid var(--red); max-width: 230px; }
+  .b-hero .photo .frame b { font-family: 'Alfa Slab One'; font-weight: 400; display: block; font-size: 18px; }
+  .b-hero .photo .frame span { font-size: 13px; color: #5b4c40; }
+  .b-menu { padding: 34px 34px 40px; }
+  .b-menu .head { text-align: center; margin-bottom: 20px; }
+  .b-menu .head .script { color: var(--orange); font-size: 28px; display: block; }
+  .b-menu .head .slab { font-size: 30px; color: var(--black); }
+  .b-list { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 40px; }
+  .b-item { display: flex; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 2px dotted #d9c8ad; }
+  .b-item img { width: 62px; height: 62px; border-radius: 50%; object-fit: cover; border: 3px solid var(--gold); }
+  .b-item h4 { margin: 0; font-family: 'Alfa Slab One'; font-weight: 400; font-size: 17px; display: flex; justify-content: space-between; gap: 10px; flex: 1; }
+  .b-item h4 span { color: var(--red); }
+  .b-item p { margin: 2px 0 0; font-size: 13px; color: #6b5a4b; }
+  .b-item .t { flex: 1; }
+
+  /* ---------- C: Lagos Colour Block (bold, playful) ---------- */
+  .c { background: var(--gold); color: var(--black); }
+  .c .mini-nav { color: var(--black); }
+  .c .mini-nav .cta { background: var(--black); color: var(--gold); padding: 9px 14px; border-radius: 999px; }
+  .c-hero { padding: 26px 28px 0; display: grid; grid-template-columns: 1.15fr .85fr; gap: 24px; align-items: end; }
+  .c-hero .kicker { font-size: 32px; color: var(--red); }
+  .c-hero h3 { font-family: 'Bowlby One', sans-serif; font-size: 66px; line-height: .95; margin: 4px 0 16px; text-transform: uppercase; color: var(--black); }
+  .c-hero p { font-size: 16px; line-height: 1.55; max-width: 440px; margin: 0 0 22px; font-weight: 600; }
+  .c .btn-primary { background: var(--black); color: var(--gold); border-radius: 999px; }
+  .c .btn-ghost { background: var(--green); color: var(--cream); border-radius: 999px; margin-left: 10px; }
+  .c-hero .photo { position: relative; padding-bottom: 28px; }
+  .c-hero .photo img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 8px solid var(--black); display: block; }
+  .c-hero .photo .badge { position: absolute; top: 6px; right: -6px; width: 108px; height: 108px; border-radius: 50%; background: var(--red); color: var(--cream); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; transform: rotate(10deg); font-weight: 800; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; }
+  .c-hero .photo .badge b { font-family: 'Bowlby One'; font-size: 22px; letter-spacing: 0; }
+  .c-blocks { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .c-block { padding: 24px 22px 28px; }
+  .c-block .script { font-size: 24px; }
+  .c-block h4 { margin: 4px 0 8px; font-family: 'Bowlby One'; font-weight: 400; font-size: 24px; text-transform: uppercase; line-height: 1; }
+  .c-block p { margin: 0; font-size: 14px; line-height: 1.5; }
+  .c-block.green { background: var(--green); color: var(--cream); }
+  .c-block.red { background: var(--red); color: var(--cream); }
+  .c-block.black { background: var(--black); color: var(--cream); }
+  .c-block.black .script { color: var(--gold); }
+
+  .meta { padding: 16px 20px 18px; background: #fff; border-top: 1px solid #e6ddd0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; font-size: 13px; color: #4d4036; }
+  .meta b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #8a7867; margin-bottom: 4px; }
+  .swatches { display: flex; gap: 4px; }
+  .swatches i { width: 22px; height: 22px; border-radius: 4px; display: inline-block; border: 1px solid rgba(0,0,0,.12); }
+
+  img { max-width: 100%; }
+  @media (max-width: 860px) {
+    .direction-label { flex-wrap: wrap; }
+    .tags { margin-left: 0; justify-content: flex-start; width: 100%; }
+    .mini-nav { gap: 12px; padding: 12px 16px; flex-wrap: wrap; }
+    .mini-nav span:not(.cta):not(.spacer) { display: none; }
+    .a-hero, .b-hero, .c-hero { grid-template-columns: 1fr; }
+    .a-hero { padding: 32px 18px; }
+    .a-hero h3 { font-size: 40px; }
+    .a-photo { max-width: 340px; margin: 0 auto; }
+    .a-photo .sticker { left: -6px; }
+    .a-menu, .c-blocks { grid-template-columns: 1fr; }
+    .a-menu { padding: 24px 18px; }
+    .b-hero .text { border-right: 0; border-bottom: 10px solid var(--gold); padding: 32px 20px; }
+    .b-hero h3 { font-size: 36px; }
+    .b-hero .photo { min-height: 300px; }
+    .b-menu { padding: 26px 18px 30px; }
+    .b-list { grid-template-columns: 1fr; }
+    .c-hero { padding: 22px 18px 0; }
+    .c-hero h3 { font-size: 46px; }
+    .c-hero .photo { max-width: 300px; margin: 0 auto; }
+    .meta { grid-template-columns: 1fr; }
+    .btn { margin: 6px 0 0 !important; }
+    .a-hero .btn, .c-hero .btn { margin-right: 8px !important; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+</head>
+<body>
+<div class="page">
+  <div class="intro">
+    <span class="eyebrow">Mama Africa Restaurant &amp; Bar · Brand proposal</span>
+    <h1>Three visual directions for your new website</h1>
+    <p>Each direction grows out of your logo: its black and gold, the colours of the headwrap, the triangle pattern and the hand-lettered "mama". All three keep the same menu, bookings and WhatsApp ordering. What changes is how Mama Africa feels the moment a guest arrives.</p>
+    <p class="note">Choose the direction that feels most like your restaurant. Details from the other two can be brought in.</p>
+  </div>
+
+  <!-- A -->
+  <section class="direction" data-choice="a-night-kitchen">
+    <div class="direction-label">
+      <span class="letter">A</span>
+      <div><h2>Night Kitchen</h2><p>The logo, extended to the whole site. Black stage, gold type, stripes as accents. Feels like the bar at 22:00.</p></div>
+      <div class="tags"><span class="tag">Closest to logo</span><span class="tag">Nightlife</span></div>
+    </div>
+    <div class="a">
+      <div class="mini-nav"><img src="images/logo.jpg" alt=""><span>Menu</span><span>Serate</span><span>Dove siamo</span><span class="spacer"></span><span class="cta">Prenota tavolo</span></div>
+      <div class="a-hero">
+        <div>
+          <div class="script kicker">mama's kitchen</div>
+          <h3>Naija flavour,<br>Cosenza nights</h3>
+          <p>Jollof cooked low and slow, suya off the charcoal, cold drinks at the bar. Nigerian food made fresh, two steps from Corso Mazzini.</p>
+          <span class="btn btn-primary">Prenota su WhatsApp</span><span class="btn btn-ghost">Vedi il menu</span>
+        </div>
+        <div class="a-photo">
+          <img src="images/dish-suya-real.jpg" alt="">
+          <div class="sticker"><b>Suya Friday</b>Grill open till 01:00</div>
+        </div>
+      </div>
+      <div class="zigzag"></div>
+      <div class="a-menu">
+        <div class="a-heading"><span class="script">from the pot</span><span class="slab">Signature dishes</span></div>
+        <div class="a-dish"><img src="images/dish-jollof.jpg" alt=""><div><h4>Jollof Rice <span>13</span></h4><p>Smoky tomato rice, fried plantain</p></div></div>
+        <div class="a-dish"><img src="images/dish-suya-real.jpg" alt=""><div><h4>Suya <span>14.5</span></h4><p>Peanut-pepper spiced beef, onions</p></div></div>
+        <div class="a-dish"><img src="images/dish-grill.jpg" alt=""><div><h4>Grilled Fish <span>16.5</span></h4><p>Whole fish, pepper sauce, plantain</p></div></div>
+      </div>
+      <div class="stripes"><span class="s-green"></span><span class="s-orange"></span><span class="s-red"></span><span class="s-gold"></span><span class="s-brown"></span><span class="s-green"></span></div>
+    </div>
+    <div class="meta">
+      <div><b>Palette</b><span class="swatches"><i style="background:#0b0907"></i><i style="background:#f2a918"></i><i style="background:#f6ecd9"></i><i style="background:#c8281e"></i><i style="background:#128a3e"></i><i style="background:#e8671a"></i></span></div>
+      <div><b>Type</b>Kaushan Script (kickers) + Alfa Slab One (headings) + Karla (text)</div>
+      <div><b>Signature move</b>Arched photo frames like a doorway, zigzag dividers, tilted "sticker" callouts</div>
+    </div>
+  </section>
+
+  <!-- B -->
+  <section class="direction" data-choice="b-ankara-table">
+    <div class="direction-label">
+      <span class="letter">B</span>
+      <div><h2>Ankara Table</h2><p>Warm cream pages like a printed menu, black and gold for structure, the stripes as borders. Feels like dinner with family.</p></div>
+      <div class="tags"><span class="tag">Food first</span><span class="tag">Most readable</span></div>
+    </div>
+    <div class="b">
+      <div class="mini-nav"><img src="images/logo.jpg" alt=""><span>Menu</span><span>Serate</span><span>Dove siamo</span><span class="spacer"></span><span class="cta">Prenota tavolo</span></div>
+      <div class="stripes"><span class="s-red"></span><span class="s-orange"></span><span class="s-gold"></span><span class="s-green"></span><span class="s-brown"></span></div>
+      <div class="b-hero">
+        <div class="text">
+          <div class="script kicker">welcome home</div>
+          <h3>Real Nigerian cooking, <em>made fresh</em> in Cosenza</h3>
+          <p>From smoky party jollof to pepper soup and suya, every plate is cooked to order the way mama makes it.</p>
+          <div><span class="btn btn-primary">Prenota su WhatsApp</span><span class="btn btn-ghost">Vedi il menu</span></div>
+        </div>
+        <div class="photo"><div class="frame"><b>Party Jollof</b><span>Our most ordered plate, smoky and slow-cooked</span></div></div>
+      </div>
+      <div class="zigzag"></div>
+      <div class="b-menu">
+        <div class="head"><span class="script">what's cooking</span><span class="slab">Il Menu</span></div>
+        <div class="b-list">
+          <div class="b-item"><img src="images/dish-jollof.jpg" alt=""><div class="t"><h4>Jollof Rice <span>13,00</span></h4><p>Smoky tomato rice, fried plantain</p></div></div>
+          <div class="b-item"><img src="images/dish-suya-real.jpg" alt=""><div class="t"><h4>Suya <span>14,50</span></h4><p>Peanut-pepper spiced beef, onions</p></div></div>
+          <div class="b-item"><img src="images/dish-grill.jpg" alt=""><div class="t"><h4>Grilled Fish <span>16,50</span></h4><p>Whole fish, pepper sauce, plantain</p></div></div>
+          <div class="b-item"><img src="images/nightlife-crowd.jpg" alt=""><div class="t"><h4>Friday Nights <span>21:30</span></h4><p>Afrobeats, Amapiano, grill till late</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="meta">
+      <div><b>Palette</b><span class="swatches"><i style="background:#fbf5ea"></i><i style="background:#0b0907"></i><i style="background:#f2a918"></i><i style="background:#c8281e"></i><i style="background:#128a3e"></i><i style="background:#e8671a"></i></span></div>
+      <div><b>Type</b>Kaushan Script (kickers) + Alfa Slab One (headings) + Karla (text)</div>
+      <div><b>Signature move</b>Split hero with full-bleed food photo, gold spine, round dish photos with gold rings</div>
+    </div>
+  </section>
+
+  <!-- C -->
+  <section class="direction" data-choice="c-lagos-colour-block">
+    <div class="direction-label">
+      <span class="letter">C</span>
+      <div><h2>Lagos Colour Block</h2><p>Whole sections in solid gold, green, red and black, taken stripe by stripe from the headwrap. Loud and joyful, like a Lagos street.</p></div>
+      <div class="tags"><span class="tag">Most creative</span><span class="tag">Boldest</span></div>
+    </div>
+    <div class="c">
+      <div class="mini-nav"><img src="images/logo.jpg" alt=""><span>Menu</span><span>Serate</span><span>Dove siamo</span><span class="spacer"></span><span class="cta">Prenota tavolo</span></div>
+      <div class="c-hero">
+        <div>
+          <div class="script kicker">oya, come and chop</div>
+          <h3>Nigerian food.<br>Cosenza vibes.</h3>
+          <p>Jollof, suya, pepper soup and cold drinks, all cooked fresh. Book a table or order takeaway on WhatsApp in one tap.</p>
+          <span class="btn btn-primary">Prenota su WhatsApp</span><span class="btn btn-ghost">Vedi il menu</span>
+        </div>
+        <div class="photo"><img src="images/dish-jollof.jpg" alt=""><div class="badge"><b>100%</b>made fresh</div></div>
+      </div>
+      <div class="c-blocks">
+        <div class="c-block green"><div class="script">from the pot</div><h4>Jollof &amp; Soups</h4><p>Party jollof, egusi, pepper soup, okra.</p></div>
+        <div class="c-block red"><div class="script">off the fire</div><h4>Suya &amp; Grill</h4><p>Charcoal suya, grilled fish, peppered wings.</p></div>
+        <div class="c-block black"><div class="script">at the bar</div><h4>Drinks &amp; Nights</h4><p>Chapman, cocktails, Afrobeats Fridays.</p></div>
+      </div>
+    </div>
+    <div class="meta">
+      <div><b>Palette</b><span class="swatches"><i style="background:#f2a918"></i><i style="background:#0b0907"></i><i style="background:#128a3e"></i><i style="background:#c8281e"></i><i style="background:#f6ecd9"></i></span></div>
+      <div><b>Type</b>Kaushan Script (kickers) + Bowlby One (headings) + Karla (text)</div>
+      <div><b>Signature move</b>Full-width colour bands per section, round photos with thick black rings, spinning badges</div>
+    </div>
+  </section>
+</div>
+</body>
+</html>
