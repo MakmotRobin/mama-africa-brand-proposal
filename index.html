@@ -32,7 +32,7 @@
   .intro h1 { font-family: 'Karla'; font-weight: 800; font-size: 26px; margin: 0 0 6px; color: #1d1712; }
   .intro p { margin: 0 0 6px; color: #4d4036; max-width: 760px; line-height: 1.5; }
   .intro .note { font-size: 13px; color: #6b5c50; }
-  .intro .eyebrow { display: inline-block; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; color: #c8281e; margin-bottom: 8px; }
+  .intro .eyebrow { display: inline-block; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; color: #b6241b; margin-bottom: 8px; }
 
   .direction { margin-top: 40px; border-radius: 10px; overflow: hidden; border: 3px solid transparent; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.08); transition: border-color .15s; }
   .direction-label { display: flex; align-items: baseline; gap: 14px; padding: 16px 20px; background: #fff; border-bottom: 1px solid #e6ddd0; }
@@ -53,7 +53,13 @@
   .mini-nav { display: flex; align-items: center; gap: 22px; padding: 14px 28px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; }
   .mini-nav img { width: 44px; height: 44px; border-radius: 6px; object-fit: cover; }
   .mini-nav .spacer { flex: 1; }
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 6px; font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .07em; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 6px; font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .07em; font-family: inherit; cursor: pointer; }
+  button.btn { border: 0; margin: 0; }
+  button.cta { border: 0; margin: 0; padding: 0; background: none; font-family: inherit; font-weight: 800; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: inherit; cursor: pointer; }
+  .btn:focus-visible, .cta:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .b .btn:focus-visible, .b .cta:focus-visible { outline-color: var(--black); }
+  .c .btn:focus-visible, .c .cta:focus-visible { outline-color: var(--black); }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 1px, 1px); white-space: nowrap; border: 0; }
 
   /* ---------- A: Night Kitchen (logo-native, dark) ---------- */
   .a { background: var(--black); color: var(--cream); }
@@ -127,13 +133,13 @@
   .c-block .script { font-size: 24px; }
   .c-block h4 { margin: 4px 0 8px; font-family: 'Bowlby One'; font-weight: 400; font-size: 24px; text-transform: uppercase; line-height: 1; }
   .c-block p { margin: 0; font-size: 14px; line-height: 1.5; }
-  .c-block.green { background: var(--green); color: var(--cream); }
+  .c-block.green { background: #0f7735; color: var(--cream); }
   .c-block.red { background: var(--red); color: var(--cream); }
   .c-block.black { background: var(--black); color: var(--cream); }
   .c-block.black .script { color: var(--gold); }
 
   .meta { padding: 16px 20px 18px; background: #fff; border-top: 1px solid #e6ddd0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; font-size: 13px; color: #4d4036; }
-  .meta b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #8a7867; margin-bottom: 4px; }
+  .meta b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #7a6858; margin-bottom: 4px; }
   .swatches { display: flex; gap: 4px; }
   .swatches i { width: 22px; height: 22px; border-radius: 4px; display: inline-block; border: 1px solid rgba(0,0,0,.12); }
 
@@ -167,7 +173,7 @@
 
 </head>
 <body>
-<div class="page">
+<main class="page">
   <div class="intro">
     <span class="eyebrow">Mama Africa Restaurant &amp; Bar · Brand proposal</span>
     <h1>Three visual directions for your new website</h1>
@@ -183,25 +189,25 @@
       <div class="tags"><span class="tag">Closest to logo</span><span class="tag">Nightlife</span></div>
     </div>
     <div class="a">
-      <div class="mini-nav"><img src="images/logo.jpg" alt=""><span>Menu</span><span>Serate</span><span>Dove siamo</span><span class="spacer"></span><span class="cta">Prenota tavolo</span></div>
+      <div class="mini-nav"><img src="images/logo.jpg" alt="Mama Africa Restaurant &amp; Bar logo"><span>Menu</span><span>Serate</span><span>Dove siamo</span><span class="spacer"></span><button type="button" class="cta">Prenota tavolo</button></div>
       <div class="a-hero">
         <div>
           <div class="script kicker">mama's kitchen</div>
           <h3>Naija flavour,<br>Cosenza nights</h3>
           <p>Jollof cooked low and slow, suya off the charcoal, cold drinks at the bar. Nigerian food made fresh, two steps from Corso Mazzini.</p>
-          <span class="btn btn-primary">Prenota su WhatsApp</span><span class="btn btn-ghost">Vedi il menu</span>
+          <button type="button" class="btn btn-primary">Prenota su WhatsApp</button><button type="button" class="btn btn-ghost">Vedi il menu</button>
         </div>
         <div class="a-photo">
-          <img src="images/dish-suya-real.jpg" alt="">
+          <img src="images/dish-suya-real.jpg" alt="Suya grilled beef skewers with onions">
           <div class="sticker"><b>Suya Friday</b>Grill open till 01:00</div>
         </div>
       </div>
       <div class="zigzag"></div>
       <div class="a-menu">
         <div class="a-heading"><span class="script">from the pot</span><span class="slab">Signature dishes</span></div>
-        <div class="a-dish"><img src="images/dish-jollof.jpg" alt=""><div><h4>Jollof Rice <span>13</span></h4><p>Smoky tomato rice, fried plantain</p></div></div>
-        <div class="a-dish"><img src="images/dish-suya-real.jpg" alt=""><div><h4>Suya <span>14.5</span></h4><p>Peanut-pepper spiced beef, onions</p></div></div>
-        <div class="a-dish"><img src="images/dish-grill.jpg" alt=""><div><h4>Grilled Fish <span>16.5</span></h4><p>Whole fish, pepper sauce, plantain</p></div></div>
+        <div class="a-dish"><img src="images/dish-jollof.jpg" alt="Jollof rice with fried plantain"><div><h4>Jollof Rice <span>13</span></h4><p>Smoky tomato rice, fried plantain</p></div></div>
+        <div class="a-dish"><img src="images/dish-suya-real.jpg" alt="Suya grilled beef skewers with onions"><div><h4>Suya <span>14.5</span></h4><p>Peanut-pepper spiced beef, onions</p></div></div>
+        <div class="a-dish"><img src="images/dish-grill.jpg" alt="Grilled whole fish with plantain"><div><h4>Grilled Fish <span>16.5</span></h4><p>Whole fish, pepper sauce, plantain</p></div></div>
       </div>
       <div class="stripes"><span class="s-green"></span><span class="s-orange"></span><span class="s-red"></span><span class="s-gold"></span><span class="s-brown"></span><span class="s-green"></span></div>
     </div>
@@ -220,25 +226,25 @@
       <div class="tags"><span class="tag">Food first</span><span class="tag">Most readable</span></div>
     </div>
     <div class="b">
-      <div class="mini-nav"><img src="images/logo.jpg" alt=""><span>Menu</span><span>Serate</span><span>Dove siamo</span><span class="spacer"></span><span class="cta">Prenota tavolo</span></div>
+      <div class="mini-nav"><img src="images/logo.jpg" alt="Mama Africa Restaurant &amp; Bar logo"><span>Menu</span><span>Serate</span><span>Dove siamo</span><span class="spacer"></span><button type="button" class="cta">Prenota tavolo</button></div>
       <div class="stripes"><span class="s-red"></span><span class="s-orange"></span><span class="s-gold"></span><span class="s-green"></span><span class="s-brown"></span></div>
       <div class="b-hero">
         <div class="text">
           <div class="script kicker">welcome home</div>
           <h3>Real Nigerian cooking, <em>made fresh</em> in Cosenza</h3>
           <p>From smoky party jollof to pepper soup and suya, every plate is cooked to order the way mama makes it.</p>
-          <div><span class="btn btn-primary">Prenota su WhatsApp</span><span class="btn btn-ghost">Vedi il menu</span></div>
+          <div><button type="button" class="btn btn-primary">Prenota su WhatsApp</button><button type="button" class="btn btn-ghost">Vedi il menu</button></div>
         </div>
-        <div class="photo"><div class="frame"><b>Party Jollof</b><span>Our most ordered plate, smoky and slow-cooked</span></div></div>
+        <div class="photo"><span class="sr-only" role="img" aria-label="Plate of jollof rice served with plantain"></span><div class="frame"><b>Party Jollof</b><span>Our most ordered plate, smoky and slow-cooked</span></div></div>
       </div>
       <div class="zigzag"></div>
       <div class="b-menu">
         <div class="head"><span class="script">what's cooking</span><span class="slab">Il Menu</span></div>
         <div class="b-list">
-          <div class="b-item"><img src="images/dish-jollof.jpg" alt=""><div class="t"><h4>Jollof Rice <span>13,00</span></h4><p>Smoky tomato rice, fried plantain</p></div></div>
-          <div class="b-item"><img src="images/dish-suya-real.jpg" alt=""><div class="t"><h4>Suya <span>14,50</span></h4><p>Peanut-pepper spiced beef, onions</p></div></div>
-          <div class="b-item"><img src="images/dish-grill.jpg" alt=""><div class="t"><h4>Grilled Fish <span>16,50</span></h4><p>Whole fish, pepper sauce, plantain</p></div></div>
-          <div class="b-item"><img src="images/nightlife-crowd.jpg" alt=""><div class="t"><h4>Friday Nights <span>21:30</span></h4><p>Afrobeats, Amapiano, grill till late</p></div></div>
+          <div class="b-item"><img src="images/dish-jollof.jpg" alt="Jollof rice with fried plantain"><div class="t"><h4>Jollof Rice <span>13,00</span></h4><p>Smoky tomato rice, fried plantain</p></div></div>
+          <div class="b-item"><img src="images/dish-suya-real.jpg" alt="Suya grilled beef skewers with onions"><div class="t"><h4>Suya <span>14,50</span></h4><p>Peanut-pepper spiced beef, onions</p></div></div>
+          <div class="b-item"><img src="images/dish-grill.jpg" alt="Grilled whole fish with plantain"><div class="t"><h4>Grilled Fish <span>16,50</span></h4><p>Whole fish, pepper sauce, plantain</p></div></div>
+          <div class="b-item"><img src="images/nightlife-crowd.jpg" alt="Guests enjoying a night at Mama Africa"><div class="t"><h4>Friday Nights <span>21:30</span></h4><p>Afrobeats, Amapiano, grill till late</p></div></div>
         </div>
       </div>
     </div>
@@ -257,15 +263,15 @@
       <div class="tags"><span class="tag">Most creative</span><span class="tag">Boldest</span></div>
     </div>
     <div class="c">
-      <div class="mini-nav"><img src="images/logo.jpg" alt=""><span>Menu</span><span>Serate</span><span>Dove siamo</span><span class="spacer"></span><span class="cta">Prenota tavolo</span></div>
+      <div class="mini-nav"><img src="images/logo.jpg" alt="Mama Africa Restaurant &amp; Bar logo"><span>Menu</span><span>Serate</span><span>Dove siamo</span><span class="spacer"></span><button type="button" class="cta">Prenota tavolo</button></div>
       <div class="c-hero">
         <div>
           <div class="script kicker">oya, come and chop</div>
           <h3>Nigerian food.<br>Cosenza vibes.</h3>
           <p>Jollof, suya, pepper soup and cold drinks, all cooked fresh. Book a table or order takeaway on WhatsApp in one tap.</p>
-          <span class="btn btn-primary">Prenota su WhatsApp</span><span class="btn btn-ghost">Vedi il menu</span>
+          <button type="button" class="btn btn-primary">Prenota su WhatsApp</button><button type="button" class="btn btn-ghost">Vedi il menu</button>
         </div>
-        <div class="photo"><img src="images/dish-jollof.jpg" alt=""><div class="badge"><b>100%</b>made fresh</div></div>
+        <div class="photo"><img src="images/dish-jollof.jpg" alt="Jollof rice with fried plantain"><div class="badge"><b>100%</b>made fresh</div></div>
       </div>
       <div class="c-blocks">
         <div class="c-block green"><div class="script">from the pot</div><h4>Jollof &amp; Soups</h4><p>Party jollof, egusi, pepper soup, okra.</p></div>
@@ -279,6 +285,6 @@
       <div><b>Signature move</b>Full-width colour bands per section, round photos with thick black rings, spinning badges</div>
     </div>
   </section>
-</div>
+</main>
 </body>
 </html>
